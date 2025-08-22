@@ -1,0 +1,85 @@
+.hov {
+  display: flex;
+  justify-content:flex-start;
+  align-items:normal;
+  height: 100vh;
+    width: 100%;
+    background-image: url(./be05c6c61194a9d9cf62026c1fcd1380e6df915c9c790cc43ae4e4dc3d4d0d0b._SX1080_FMpng_.png);
+    background-position: center;
+    background-size:cover;
+    height: 600px;
+}
+.textbox {
+  position:relative;
+  width: 700px;
+  justify-content:center;
+  height: 50%;
+  cursor: pointer;
+  overflow: hidden;
+}
+
+/* Common styles */
+.textdefault{
+
+  position: absolute;
+  justify-content: center;
+  margin-left:200px ;
+  margin-top:30px ;
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+.texthover {
+  top: 0;
+  left: 0;
+  right: 0;
+  position: absolute;
+  justify-content: center;
+  transition: opacity 0.6s ease, transform 0.6s ease;
+  padding: 20px;
+}
+
+/* Default visible */
+.textdefault {
+  opacity: 1;
+  transform: translateY(0);
+  z-index: 1;
+}
+
+/* Hover hidden initially */
+.texthover {
+  opacity: 0;
+  transform: translateY(20px);
+  z-index: 0;
+}
+
+/* On hover */
+.textbox:hover .textdefault {
+  opacity: 0;
+  transform: translateY(-20px);
+  z-index: 0;
+}
+
+.textbox:hover .texthover {
+  opacity: 1;
+  transform: translateY(0);
+  z-index: 1;
+}
+
+/* Optional fonts inside */
+.textdefault h1 {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 42px;
+}
+
+.texthover h3 {
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  font-size: 18px;
+  line-height: 1.5;
+  text-align: center;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;  /* IE/Edge */
+  scrollbar-width: none;     /* Firefox */
+}
